@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/HYDVERSE (6).html"
+    }
+  ]
+}
